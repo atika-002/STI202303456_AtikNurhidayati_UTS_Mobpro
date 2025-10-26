@@ -1,0 +1,32 @@
+name: my_event_planner
+description: Aplikasi untuk mengelola event seperti seminar, ulang tahun, dan kegiatan kampus
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+  image_picker: ^1.0.7
+  url_launcher: ^6.2.4
+  path_provider: ^2.1.2
+  video_player: ^2.8.2
+  chewie: ^1.7.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
